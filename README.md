@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Gulayim 👋
 
-<!--
-**gulayim-qa/gulayim-qa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QA / AQA инженер с опытом более 5 лет в банковских и финтех проектах.
 
-Here are some ideas to get you started:
+## О себе
+В тестировании уже больше 5 лет. Работала с банковскими системами — платежи, документы, интеграции, API.  
+Есть опыт как ручного, так и автоматизированного тестирования.  
+Хорошо понимаю, как устроены бизнес-процессы, поэтому при тестировании смотрю не только на баги, но и на логику продукта в целом.  
+Привыкла работать в команде: общаюсь с разработчиками, аналитиками, быстро вникаю в задачи и довожу их до результата.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## UI тестирование
+- Пишу автотесты на Selenium / Selenide / Playwright  
+- Использую Page Object, стараюсь держать код чистым и поддерживаемым  
+- Работаю с Java, Python, Pytest, TestNG, JUnit  
+
+## API тестирование
+- Тестирую API через Postman (коллекции, переменные, окружения)  
+- Пишу автотесты на Rest Assured  
+- Проверяю ответы, статусы, бизнес-логику  
+- Использую Swagger и Newman  
+
+## Дополнительно
+- Работаю с БД (MySQL, PostgreSQL, Oracle), пишу SQL-запросы для проверки данных  
+- Есть опыт с Kafka и RabbitMQ  
+- Смотрю логи через Grafana и Kibana  
+- Настраивала CI/CD (Jenkins, GitLab CI, GitHub Actions)  
+- Использую Docker для стабильных запусков  
+- Веду тест-кейсы в Testomat / TestRail, баги в Jira  
+- Формирую отчёты через Allure  
+
+## Чем занимаюсь в работе
+- Покрываю функционал тестами (UI + API)  
+- Провожу регрессию и смоук тестирование  
+- Проверяю данные и интеграции  
+- Завожу баги и сопровождаю до закрытия  
+- Помогаю команде выпускать стабильный продукт  
+
+## Контакты
+- Telegram: @gulokombay  
+- Email: gulajymokombaeva973@gmail.com  
